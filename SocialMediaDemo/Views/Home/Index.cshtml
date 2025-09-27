@@ -1,0 +1,21 @@
+﻿
+@{
+    ViewBag.Title = "Home";
+}
+
+<div class="d-flex flex-row gap-3 p-3">
+    <div class="card" style="width:18em;">
+        <div class="card-body"><a href="@ViewBag.SocialMediaAccounts.Facebook">Facebook</a></div>
+    </div>
+    <div class="card" style="width:18em">
+        <div class="card-body"><a href="@ViewBag.SocialMediaAccounts.Twitter">Twitter</a></div>
+    </div>
+    <div class="card" style="width:18em">
+        <div class="card-body"><a href="@ViewBag.SocialMediaAccounts.Youtube">Youtube</a></div>
+    </div>
+    <environment exclude="Development">
+        <div class="card" style="width:18em">
+            <div class="card-body"><a href="@ViewBag.SocialMediaAccounts.Instagram">Instagram</a></div>
+        </div>
+    </environment>
+</div>
